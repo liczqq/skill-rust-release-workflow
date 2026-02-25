@@ -1,0 +1,10 @@
+name: rust-release-workflow
+description: Rust 项目的 GitHub Actions 多平台自动发布 workflow
+version: 1.0.0
+author: Kody
+tags:
+  - rust
+  - github-actions
+  - release
+  - ci-cd
+  - cross-platform
